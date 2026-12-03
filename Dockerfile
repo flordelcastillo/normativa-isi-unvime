@@ -9,6 +9,7 @@ RUN npm run build
 # ---- 2) servidor (FastAPI) con OCR para el autocompletado al subir PDFs ----
 FROM python:3.12-slim
 RUN apt-get update \
+ && apt-get upgrade -y \
  && apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-spa \
  && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
