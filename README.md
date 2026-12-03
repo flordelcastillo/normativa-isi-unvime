@@ -1,5 +1,8 @@
 # Normativa ISI · UNViMe
 
+[![docker-scan](https://github.com/flordelcastillo/normativa-isi-unvime/actions/workflows/docker-scan.yml/badge.svg)](https://github.com/flordelcastillo/normativa-isi-unvime/actions/workflows/docker-scan.yml)
+[![pages](https://github.com/flordelcastillo/normativa-isi-unvime/actions/workflows/pages.yml/badge.svg)](https://github.com/flordelcastillo/normativa-isi-unvime/actions/workflows/pages.yml)
+
 Visor de la normativa de la carrera **Ingeniería en Sistemas de Información** de la Universidad Nacional de Villa Mercedes, organizada para armar la presentación de acreditación.
 
 **Versión publicada:** https://flordelcastillo.github.io/normativa-isi-unvime/
